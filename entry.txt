@@ -1,0 +1,1 @@
+January 1, 2027: the world ends at midnight when the new year fails to load, and the developer marks the bug 'won't fix'.
